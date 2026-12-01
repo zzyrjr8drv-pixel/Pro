@@ -1,13 +1,15 @@
 # Social Research Methods Study Lab
 
-A source-first, expandable study website for all ten Social Research Methods lecture PPTs.
+An expandable study website for all ten Social Research Methods lecture PPTs.
 
-## Modes
-- Long-answer / essay question practice with model answer points and self-check rubrics.
-- English-to-Chinese active recall.
-- Chinese-to-English term recall with Chinese explanation.
-- Matching English terms to Chinese definitions.
-- Review mode prioritizing terms marked partial or unknown.
+## No multiple-choice questions
+All knowledge questions are answered by writing:
+- Long-answer / essay responses with reference answer points and self-check rubrics.
+- English term → write a full Chinese explanation.
+- Chinese concept → write the English academic term and explain it in Chinese.
+- Definition-to-term matching → read a Chinese definition and type the English term yourself. No answer options, letters, or dropdown choices.
+
+The only buttons in vocabulary practice record self-assessed mastery ("I remember" / "I need to review"); they are not answer options.
 
 ## Included PPT areas
 1. Sampling Logic
@@ -21,10 +23,15 @@ A source-first, expandable study website for all ten Social Research Methods lec
 9. Qualitative Research Part I
 10. Qualitative Research Part II
 
+## Features
+- Choose one PPT or mix all ten PPTs.
+- Randomly draw up to ten questions per session; repeat sessions to continue practicing.
+- Review terms marked as needing revision.
+- Add long-answer questions and bilingual terms without replacing existing content.
+- Export/import JSON to back up or move custom questions and progress.
+
 ## Use
-Open `index.html` with GitHub Pages enabled. Progress and custom content are stored in browser local storage. Use Export JSON to back up and Import JSON to restore or move the bank between browsers/devices.
+Open `index.html` with GitHub Pages enabled. Progress and custom content are stored in browser local storage. The long-answer mode reveals reference answer points and a self-check rubric; it does not claim to automatically grade free-text answers.
 
 ## Content integrity
-The initial bank includes seed essay questions and terminology drawn from the study topics already established. For precise page-specific coverage, add or refine items against the original PPTs using Content Manager. Custom items are additive: existing content is not overwritten.
-
-The long-answer mode is a self-assessment workflow. It reveals answer points and rubric; it does not claim to grade free-text responses automatically.
+The initial bank contains seed questions and terminology based on the current study outline. For precise page-specific coverage, add or refine items against the original PPTs using Content Manager. New items are additive.
