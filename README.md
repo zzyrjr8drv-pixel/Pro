@@ -36,3 +36,19 @@ Questions are practice rewrites and scenario applications based on the user-prov
 ## Storage note
 
 Progress and custom questions use the browser's localStorage. Use **匯出題庫 JSON** regularly to keep a portable backup; local data is not automatically synchronised across devices or browsers.
+
+
+## Social Research Methods Question Studio
+
+A separate course-specific app is available at `research-methods/index.html`. It preserves the existing Social Assistance Exam Lab and adds a dedicated cumulative question workspace for the ten Social Research Methods PPTs.
+
+Features:
+- Long-answer / essay prompts only (no conventional single-choice quiz mode).
+- Bilingual active recall: English term → Chinese term and meaning; Chinese term → English term and meaning.
+- Terminology-to-meaning matching game.
+- Chapter filters for all ten PPTs.
+- Randomised repeat sessions and a mixed practice mode.
+- Add long-answer prompts and bilingual glossary items in the interface.
+- Local progress and custom bank storage, with JSON import/export backup.
+
+The initial build includes a small, source-grounded starter set for Sampling Logic and Pilot Test / Item Analysis. The remaining chapters are present as expandable chapter slots; add their question and term banks from the original PPTs before treating them as fully populated. The interface deliberately does not invent content for chapters whose slide details have not yet been imported.
